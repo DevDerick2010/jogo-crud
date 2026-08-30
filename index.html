@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div>
+            <h1>🎮 Mini World</h1>
+            <p>Seu pequeno mundo virtual</p>
+        </div>
+
+        <div class="contador">
+            Jogadores: <span id="contador">0</span>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- MAPA -->
+
+        <section class="area-jogo">
+
+            <div class="titulo-area">
+                <h2>🌎 Mundo</h2>
+                <span>Os jogadores estão explorando o mapa</span>
+            </div>
+
+            <div id="mapa">
+
+                <!-- ÁGUA -->
+
+                <div class="lago"></div>
+
+                <!-- ESTRADAS -->
+
+                <div class="estrada estrada-horizontal"></div>
+
+                <div class="estrada estrada-vertical"></div>
+
+
+                <!-- CASAS -->
+
+                <div class="casa casa1">
+                    🏠
+                </div>
+
+                <div class="casa casa2">
+                    🏡
+                </div>
+
+
+                <!-- ÁRVORES -->
+
+                <div class="arvore arvore1">🌳</div>
+                <div class="arvore arvore2">🌳</div>
+                <div class="arvore arvore3">🌲</div>
+                <div class="arvore arvore4">🌲</div>
+                <div class="arvore arvore5">🌳</div>
+
+
+                <!-- JOGADORES APARECEM AQUI -->
+
+            </div>
+
+        </section>
+
+
+        <div class="baixo">
+
+
+            <!-- CADASTRO -->
+
+            <section class="painel">
+
+                <h2>👤 Novo jogador</h2>
+
+                <p class="descricao">
+                    Crie um personagem para entrar no mundo.
+                </p>
+
+                <form id="formulario">
+
+                    <label for="nome">Nome do jogador</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Ex: Derick"
+                        required
+                    >
+
+
+                    <label for="velocidade">Velocidade</label>
+
+                    <select id="velocidade">
+
+                        <option value="1">🐢 1 - Lento</option>
+
+                        <option value="2" selected>
+                            🚶 2 - Normal
+                        </option>
+
+                        <option value="3">
+                            🏃 3 - Rápido
+                        </option>
+
+                        <option value="4">
+                            ⚡ 4 - Muito rápido
+                        </option>
+
+                        <option value="5">
+                            🚀 5 - Super rápido
+                        </option>
+
+                    </select>
+
+
+                    <label for="cor">Cor do personagem</label>
+
+                    <input
+                        type="color"
+                        id="cor"
+                        value="#3498db"
+                    >
+
+
+                    <button type="submit" class="btn-criar">
+                        ➕ Criar jogador
+                    </button>
+
+                </form>
+
+
+                <button
+                    onclick="salvar()"
+                    class="btn-salvar"
+                >
+                    💾 Salvar jogadores
+                </button>
+
+            </section>
+
+
+            <!-- LISTA -->
+
+            <section class="painel">
+
+                <div class="titulo-lista">
+
+                    <div>
+                        <h2>📋 Jogadores</h2>
+                        <p class="descricao">
+                            Gerencie seus personagens.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div id="jogadores">
+
+                    <!-- JOGADORES APARECEM AQUI -->
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Mini World • Projeto CRUD com HTML, CSS e JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
